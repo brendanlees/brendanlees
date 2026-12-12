@@ -3,7 +3,6 @@
   "location": "brisbane, au",
   "rows": {
     "work": [
-      "steady digital",
       "web",
       "automation",
       "ai"
@@ -24,7 +23,7 @@
       "ansible",
       "docker",
       "bash",
-      "cloud"
+      "aws"
     ],
     "ai": [
       "pi",
@@ -32,10 +31,9 @@
       "omlx",
       "n8n"
     ],
-    "desk": [
+    "tools": [
       "neovim",
-      "ghostty",
-      "herdr",
+      "obsidian",
       "rex"
     ]
   },
@@ -44,7 +42,6 @@
   "learning": [
     "kubernetes",
     "terraform",
-    "aws",
     "go"
   ],
   "site": "steadydigital.co",
