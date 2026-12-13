@@ -1,5 +1,5 @@
 {
-  "tagline": "web developer & homelab tinkerer",
+  "tagline": "software engineer & homelab tinkerer",
   "location": "brisbane, au",
   "rows": {
     "work": [
@@ -7,11 +7,22 @@
       "automation",
       "ai"
     ],
+    "languages": [
+      "typescript",
+      "python",
+      "php",
+      "bash"
+    ],
     "stack": [
       "astro",
-      "typescript",
-      "php",
-      "wordpress"
+      "node.js",
+      "sqlite"
+    ],
+    "infra": [
+      "aws",
+      "docker",
+      "ansible",
+      "cloudflare"
     ],
     "homelab": [
       "proxmox",
@@ -19,22 +30,16 @@
       "traefik",
       "forgejo"
     ],
-    "ops": [
-      "ansible",
-      "docker",
-      "bash",
-      "aws"
-    ],
-    "ai": [
+    "agents": [
       "pi",
       "hermes",
-      "omlx",
-      "n8n"
+      "omlx"
     ],
     "tools": [
       "neovim",
       "obsidian",
-      "rex"
+      "rex",
+      "n8n"
     ]
   },
   "upgrade_command": "brendan --upgrade devops",
