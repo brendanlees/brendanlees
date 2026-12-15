@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="489" viewBox="0 0 820 489" role="img" aria-labelledby="t" font-family="'JetBrainsMono Nerd Font', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
-  <title id="t">brendan, software engineer &amp; homelab tinkerer in Brisbane. work: web, automation, ai; languages: typescript, python, php, bash; stack: astro, node.js, sqlite; infra: aws, docker, ansible, cloudflare; homelab: proxmox, komodo, traefik, forgejo; agents: pi, hermes, omlx; tools: neovim, obsidian, rex, n8n; theme: moonfly. Currently learning: kubernetes, terraform, go. steadydigital.co</title>
+  <title id="t">brendan, developer &amp; homelab tinkerer in Brisbane. work: web, automation, ai; languages: typescript, python, php, bash; stack: astro, node.js, sqlite; infra: aws, docker, ansible, cloudflare; homelab: proxmox, komodo, traefik, forgejo; agents: pi, hermes, omlx; tools: neovim, obsidian, rex, n8n; theme: moonfly. Currently learning: kubernetes, terraform, go. steadydigital.co</title>
   <rect x="0.5" y="0.5" width="819" height="488" rx="10" fill="#080808" stroke="#323437"/>
   <path d="M10.5 0.5h799a10 10 0 0 1 10 10V38H0.5V10.5a10 10 0 0 1 10-10z" fill="#1c1c1c"/>
   <line x1="0.5" y1="38" x2="819.5" y2="38" stroke="#323437"/>
@@ -7,7 +7,7 @@
   <text x="410" y="24" text-anchor="middle" fill="#9e9e9e" font-size="13">brendan@github: ~</text>
   <g font-size="15.5">
     <text x="28" y="84" xml:space="preserve"><tspan fill="#79dac8">❯ </tspan><tspan fill="#c6c6c6">whoami --verbose</tspan></text>
-    <text x="28" y="126" xml:space="preserve"><tspan fill="#80a0ff" font-weight="700">brendan</tspan><tspan fill="#626262">  ·  </tspan><tspan fill="#c6c6c6">software engineer &amp; homelab tinkerer</tspan><tspan fill="#626262">  ·  </tspan><tspan fill="#e3c78a">brisbane, au</tspan></text>
+    <text x="28" y="126" xml:space="preserve"><tspan fill="#80a0ff" font-weight="700">brendan</tspan><tspan fill="#626262">  ·  </tspan><tspan fill="#c6c6c6">developer &amp; homelab tinkerer</tspan><tspan fill="#626262">  ·  </tspan><tspan fill="#e3c78a">brisbane, au</tspan></text>
     <text x="28" y="165" xml:space="preserve"><tspan fill="#cf87e8">work</tspan></text><text x="150" y="165" xml:space="preserve"><tspan fill="#c6c6c6">web</tspan><tspan fill="#626262"> · </tspan><tspan fill="#c6c6c6">automation</tspan><tspan fill="#626262"> · </tspan><tspan fill="#c6c6c6">ai</tspan></text>
     <text x="28" y="191" xml:space="preserve"><tspan fill="#cf87e8">languages</tspan></text><text x="150" y="191" xml:space="preserve"><tspan fill="#c6c6c6">typescript</tspan><tspan fill="#626262"> · </tspan><tspan fill="#c6c6c6">python</tspan><tspan fill="#626262"> · </tspan><tspan fill="#c6c6c6">php</tspan><tspan fill="#626262"> · </tspan><tspan fill="#c6c6c6">bash</tspan></text>
     <text x="28" y="217" xml:space="preserve"><tspan fill="#cf87e8">stack</tspan></text><text x="150" y="217" xml:space="preserve"><tspan fill="#c6c6c6">astro</tspan><tspan fill="#626262"> · </tspan><tspan fill="#c6c6c6">node.js</tspan><tspan fill="#626262"> · </tspan><tspan fill="#c6c6c6">sqlite</tspan></text>
